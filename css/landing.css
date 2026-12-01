@@ -228,3 +228,13 @@ button, input { font: inherit; color: inherit; }
   .js .film-inner video { transform: none; }
   .js .media-ctl { opacity: 1; }
 }
+
+/* ביטוח נסיעות — קישור שותפים ל-TOOSU (2026-12-01) */
+.s-insure { --f: #fff; }
+.ins { text-align: center; padding-block: var(--sec); display: flex; flex-direction: column; align-items: center; }
+.ins .lede { margin-inline: auto; max-width: 40ch; }
+.ins .btns { justify-content: center; margin-top: 30px; }
+.ins-kicker { margin: 0 0 12px; font: 700 15px/1 var(--head); letter-spacing: .08em; color: var(--blue); }
+.btn-ins { background: var(--blue); color: #fff; }
+@media (hover: hover) and (pointer: fine) { .btn-ins:hover { background: var(--blue-hover); } }
+.ins-note { margin: 22px auto 0; max-width: 52ch; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
